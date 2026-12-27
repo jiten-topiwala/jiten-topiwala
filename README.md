@@ -4,7 +4,7 @@
 
 I take robots from an idea, or from a stalled prototype, to a tested and deployed system — mechanical design, embedded firmware, control, simulation and autonomy. Currently running my own practice, **KENEVOR** (Robotics · Automation · AI), delivering for clients across the US and Europe.
 
-🔗 **[Portfolio & case studies →](https://jiten-topiwala.github.io/Portfolio/)**
+🔗 **[Portfolio & case studies →](https://jitentopiwala.com/)**
 
 ---
 
@@ -27,7 +27,7 @@ I take robots from an idea, or from a stalled prototype, to a tested and deploye
 | Conversational humanoid (Unitree R1) | Speech, camera awareness and gesture dispatch on a 26-DOF robot, proven in simulation before hardware |
 | Transformable surveillance robot | Single-actuator wheel↔track transformation — patent in process, multi-award winner |
 
-More, with full write-ups → **[the portfolio](https://jiten-topiwala.github.io/Portfolio/#projects)**
+More, with full write-ups → **[the portfolio](https://jitentopiwala.com/#projects)**
 
 ### Research
 
@@ -42,4 +42,4 @@ More, with full write-ups → **[the portfolio](https://jiten-topiwala.github.io
 
 Available for robotics consulting and contract builds — simulation, motion planning, legged and humanoid control, ROS 2 autonomy and industrial automation.
 
-📬 [jitentopiwala7@gmail.com](mailto:jitentopiwala7@gmail.com) · [LinkedIn](https://linkedin.com/in/jiten-topiwala) · [Portfolio](https://jiten-topiwala.github.io/Portfolio/)
+📬 [jitentopiwala7@gmail.com](mailto:jitentopiwala7@gmail.com) · [LinkedIn](https://linkedin.com/in/jiten-topiwala) · [Portfolio](https://jitentopiwala.com/)
